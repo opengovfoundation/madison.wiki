@@ -20,4 +20,6 @@
 
 ## Document Page With Annotations Displayed
 
+* The annotation sidebar will slide out from the right when an annotation anchor is clicked *
+
 ![Document Page with Annotations](https://raw.githubusercontent.com/opengovfoundation/madison-assets/master/redesign/Document%23Show_r3_Windowed-for-discussion.png)
