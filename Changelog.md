@@ -9,4 +9,4 @@
 * The entire public interface has been redesigned.  You can read notes on the redesign process [here ( need link )]()
 * The entire build process has changed.  You can read the notes on the new build process [here ( need link )]()
 * The Angular front-end architecture has been refactored.  You can read the notes on the new front-end architecture [here (need link)]()
-* All front-end notifications are now handled through `angular-growl`
+* All front-end notifications are now handled through `angular-growl`.  See how to pass notifications from the API to Angular [here (need link)]()
