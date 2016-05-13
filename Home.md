@@ -1,8 +1,7 @@
 ### Pages
 
-* [Madison architecture](https://github.com/opengovfoundation/madison/wiki/Madison-Architecture)
-* [Annotations](https://github.com/opengovfoundation/madison/wiki/Integration-with-H) 
-* [Planned Features](https://github.com/opengovfoundation/madison/wiki/Planned-Features)
+* [Architecture](https://github.com/opengovfoundation/madison/wiki/Architecture)
+* [Roadmap](https://github.com/opengovfoundation/madison/wiki/Roadmap)
 
 ## A brief overview of Madison:
 
@@ -10,16 +9,12 @@ Madison is a collaborative, crowd-sourced document editing platform.  It can be 
 
 Join the [Google Group](https://groups.google.com/a/opengovfoundation.org/forum/#!forum/madison-devs) to stay up to date.  
 
-## The Madison Document Architecture
-
-Right now Madison stores documents in a mysql database that hold the top-level document information in one table, and the content ( line by line ) in another.  The document content is also in a tree structure with each line storing the id of the line that contains it ( in an outline-like structure ).  The annotations are then attached to the id of the line they target.  This makes drafting, storing, and accessing the documents very difficult and Madison cannot handle overly lengthy documents due to the many mysql queries that must be run to identify the document structure.
-
-We are in the middle of transitioning to a new document storage system.  Documents can now be edited as [standard Markdown files](http://daringfireball.net/projects/markdown/syntax), and Wysiwyg editor is available.  These files are pre-rendered as html when saved to be delivered to the browser, rather than costly parsing on each side.
-
 Check out the entire [Madison architecture](https://github.com/opengovfoundation/madison/wiki/Madison-Architecture).
 
-## Where we're going
+## Architecture
 
-We need a solution that can work both technically but also for the average individual that will be drafting and collaborating on these documents.  The documents are now stored as whole markdown files, with rendered-html versions available for quicker loading; the annotations should be used as git commits to those files.  This allows the documents to be easily drafted, exported, and versioned to track the changes to the documents.  
+Madison is composed of a Laravel (PHP) application delivering a JSON REST API, and a static frontend built with Angular JS.  All you need to run it is a standard LAMP/LEMP stack.  [Read more about the architecture.](https://github.com/opengovfoundation/madison/wiki/Architecture)
 
-On the annotation side, we will be using [Annotator](http://annotateit.org) to facilitate feedback on the documents.  
+## Roadmap
+
+Currently, we are in the process of restructuring the project to make deployment easier - this work makes up the [3.0 Milestone](https://github.com/opengovfoundation/madison/issues?q=is%3Aopen+is%3Aissue+milestone%3A3.0).  [Read more about our Roadmap.](https://github.com/opengovfoundation/madison/wiki/Roadmap)
