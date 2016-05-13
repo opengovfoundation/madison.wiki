@@ -1,9 +1,4 @@
-### Pages
-
-* [Architecture](https://github.com/opengovfoundation/madison/wiki/Architecture)
-* [Roadmap](https://github.com/opengovfoundation/madison/wiki/Roadmap)
-
-## A brief overview of Madison:
+## A brief overview of Madison
 
 Madison is a collaborative, crowd-sourced document editing platform.  It can be used for any type of document, but has been built with the idea of using it to gather input on policy documents on the federal, state, and municipal levels.
 
