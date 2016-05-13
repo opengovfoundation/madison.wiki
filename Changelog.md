@@ -1,8 +1,7 @@
 # Version 2.1
 
-Various improvements to document management:
-
-* Documents can be private, public, or unpublished.
+* Upgraded to Laravel 5.1, Angular 1.4
+* Documents have statuses and can be private, public, or unpublished.
 * Authors can view document statistics and export comments to review.
 * Multiple documents can be featured.
 * Documents can have images.
