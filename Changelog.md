@@ -1,6 +1,22 @@
+# Version 2.1
+
+Various improvements to document management:
+
+* Documents can be private, public, or unpublished.
+* Authors can view document statistics and export comments to review.
+* Multiple documents can be featured.
+* Documents can have images.
+* Annotations no longer collide in the sidebar.
+* Improved support for mobile & older (IE9) browsers.
+* Better handling for SSL.
+* Now allows much longer documents and comments.
+
 # Version 2.0
 
-The core of Madison has been rewritten to better use Angular.  The frontend has been more properly isolated from the backend.
+* The entire application has been redesigned with a design by @boboroshi
+* The core of Madison has been rewritten to better use Angular.  
+* The frontend has been more properly isolated from the backend.
+
 
 # Version 1.8
 
