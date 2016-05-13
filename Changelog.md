@@ -1,4 +1,8 @@
-# 1.8 Milestone
+# Version 2.0
+
+The core of Madison has been rewritten to better use Angular.  The frontend has been more properly isolated from the backend.
+
+# Version 1.8
 
 *This changelog is unfinished*
 
