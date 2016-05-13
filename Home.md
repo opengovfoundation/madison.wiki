@@ -4,8 +4,6 @@ Madison is a collaborative, crowd-sourced document editing platform.  It can be 
 
 Join the [Google Group](https://groups.google.com/a/opengovfoundation.org/forum/#!forum/madison-devs) to stay up to date.  
 
-Check out the entire [Madison architecture](https://github.com/opengovfoundation/madison/wiki/Madison-Architecture).
-
 ## Architecture
 
 Madison is composed of a Laravel (PHP) application delivering a JSON REST API, and a static frontend built with Angular JS.  All you need to run it is a standard LAMP/LEMP stack.  [Read more about the architecture.](https://github.com/opengovfoundation/madison/wiki/Architecture)
