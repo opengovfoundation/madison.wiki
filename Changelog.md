@@ -15,7 +15,7 @@
 * The entire application has been redesigned with a design by @boboroshi
 * The core of Madison has been rewritten to better use Angular.  
 * The frontend has been more properly isolated from the backend.
-
+* Madison can now be translated into other languages via localization files.
 
 # Version 1.8
 
