@@ -2,7 +2,7 @@
 
 Madison is a collaborative, crowd-sourced document editing platform.  It can be used for any type of document, but has been built with the idea of using it to gather input on policy documents on the federal, state, and municipal levels.
 
-Join the [Google Group](https://groups.google.com/a/opengovfoundation.org/forum/#!forum/madison-devs) to stay up to date.  
+Join the [Google Group](https://groups.google.com/forum/#!forum/madison-developers) to stay up to date.  
 
 ## Architecture
 
